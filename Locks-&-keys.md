@@ -1,9 +1,18 @@
 # How locking works
 Locks in territorial are a little unique. As a player you are able to lock literally any block entity**, vanilla or modded. This lock doesn't make the block un-breakable but instead makes it much harder to get into. There are different tiers of locks available from the ordinary padlock crafted using iron to the netherite lock which is pretty tricky to get into.
 
-A brief overview of each lock and there properties is given below...
-
 ** [What is a block entity?](https://minecraft.gamepedia.com/Block_entity)
+
+A brief overview of each lock and there properties is given below...
+| Lock name | Blast resistance | Mining speed modifier | Break time | Break time (efficiency 5) |
+| --- | --- | --- | --- | --- |
+| Padlock | 4 (TNT) | 1.5% | 28s | 5s |
+| Gold Padlock | 1 (Ghast) | 10% | 10s | 1s |
+| Diamond Padlock | 6 (Charged creeper/End crystal) | 0.78% | 46s | 15s |
+| Netherite Padlock | 8 (Wither) | 0.52% | 2 mins | 20s |
+
+* `Un-enchanted break time` - Based upon how long it takes to break a chest with a diamond axe
+* `Enchanted break time` - The same but with an efficiency 5 axe
 
 ## Locking a block
 1) Craft a padlock and rename it in an anvil with a unique, memorable name
