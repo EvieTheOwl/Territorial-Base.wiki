@@ -1,7 +1,7 @@
-## How locking works
+# How locking works
 Locks in territorial are a little unique. As a player you are able to lock literally any block entity ([What is a block entity?](https://minecraft.gamepedia.com/Block_entity)), vanilla or modded. This lock doesn't make the block un-breakable but instead makes it much harder to get into. There are different tiers of locks available from the ordinary padlock crafted using iron to the netherite lock which is pretty tricky to get into.
 
-### Lock Properties
+## Lock Properties
 | Lock name | Blast resistance | Mining speed modifier | Break time | Break time (efficiency 5) |
 | --- | --- | --- | --- | --- |
 | Padlock | 4 (TNT) | 1.5% | 28s | 5s |
@@ -12,25 +12,25 @@ Locks in territorial are a little unique. As a player you are able to lock liter
 * `Un-enchanted break time` - Based upon how long it takes to break a chest with a diamond axe
 * `Enchanted break time` - The same but with an efficiency 5 axe
 
-### Locking a block ([Video Example](https://streamable.com/e/lo3z08))
+## Locking a block ([Video Example](https://streamable.com/e/lo3z08))
 1) Craft a padlock and rename it in an anvil with a unique, memorable name
 2) Shift right click on any block entity you want to lock, this can be a chest, enchantment table, modded block etc...
 
-### Giving access to other players
+## Giving access to other players
 1) Craft a key and rename it in an anvil to the same name as your padlock
 2) Give it to another player
 3) That player can now access the chest whenever the key is in there hand, inventory or key ring / wallet
 
-### Breaking a lock
-#### 🔓 Lockpick Method
+## Breaking a lock
+### 🔓 Lockpick Method
 Your best bet for getting into a locked block is by using a lockpick. These are easy to craft and are enchantable, be warned however they tend to break easily.
   
-#### ⛏️ By brute force
+### ⛏️ By brute force
 You may want to grab yourself diamond tool with efficiency on it as the time required to break locked blocks is significantly increased. It is still possible however.
 
-#### 🧨 Explosions
+### 🧨 Explosions
 You can try blowing up a chest. Different locks have different blast resistances though with the netherite lock being entirely blast proof
 
-### Additional stuff
+## Additional stuff
 
 **Streamers** - There is a config option called `show lock name` which if set to `false` will hide the locks name, this may be useful when streaming to make sure no one makes a key with the same name as your lock and griefs/steals your stuff
