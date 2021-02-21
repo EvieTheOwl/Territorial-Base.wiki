@@ -7,7 +7,7 @@ Locks in territorial are a little unique. As a player you are able to lock liter
 | Padlock | 4 (TNT) | 1.5% | 28s | 5s |
 | Gold Padlock | 1 (Ghast) | 10% | 10s | 1s |
 | Diamond Padlock | 6 (Charged creeper/End crystal) | 0.78% | 46s | 15s |
-| Netherite Padlock | 8 (Wither) | 0.52% | 80s | 20s |
+| Netherite Padlock | 8 (Wither) | 0.52% | 1 min 20s | 20s |
 
 * `Un-enchanted break time` - Based upon how long it takes to break a chest with a diamond axe
 * `Enchanted break time` - The same but with an efficiency 5 axe
