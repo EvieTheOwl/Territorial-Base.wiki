@@ -14,7 +14,7 @@ Locks in territorial are a little unique. As a player you are able to lock liter
 
 ### Locking a block ([Video Example](https://streamable.com/e/lo3z08))
 1) Craft a padlock and rename it in an anvil with a unique, memorable name
-2) Shift right click on any block entity** you want to lock, this can be a chest, enchantment table, modded block etc...
+2) Shift right click on any block entity you want to lock, this can be a chest, enchantment table, modded block etc...
 
 ### Giving access to other players
 1) Craft a key and rename it in an anvil to the same name as your padlock
