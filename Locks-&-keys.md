@@ -1,9 +1,7 @@
 # How locking works
 Locks in territorial are a little unique. As a player you are able to lock literally any block entity ([What is a block entity?](https://minecraft.gamepedia.com/Block_entity)), vanilla or modded. This lock doesn't make the block un-breakable but instead makes it much harder to get into. There are different tiers of locks available from the ordinary padlock crafted using iron to the netherite lock which is pretty tricky to get into.
 
-
-
-A brief overview of each lock and there properties is given below...
+## Lock Properties
 | Lock name | Blast resistance | Mining speed modifier | Break time | Break time (efficiency 5) |
 | --- | --- | --- | --- | --- |
 | Padlock | 4 (TNT) | 1.5% | 28s | 5s |
@@ -26,10 +24,12 @@ A brief overview of each lock and there properties is given below...
 
 ## Breaking a lock
 ### 🔓 Lockpick Method
-Your best bet for getting into a locked block is by using a `lockpick`. These are easy to craft and are enchantable, be warned however they tend to break easily.
+Your best bet for getting into a locked block is by using a lockpick. These are easy to craft and are enchantable, be warned however they tend to break easily.
   
 ### ⛏️ By brute force
 You may want to grab yourself diamond tool with efficiency on it as the time required to break locked blocks is significantly increased. It is still possible however.
 
 ### 🧨 Explosions
 You can try blowing up a chest. Different locks have different blast resistances though with the netherite lock being entirely blast proof
+
+`footnote: recipes are not included in the wiki, these can instead be found through REI (roughly enough items)`
