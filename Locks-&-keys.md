@@ -30,5 +30,3 @@ You may want to grab yourself diamond tool with efficiency on it as the time req
 
 #### 🧨 Explosions
 You can try blowing up a chest. Different locks have different blast resistances though with the netherite lock being entirely blast proof
-
-__footnote: recipes are not included in the wiki, these can instead be found through REI (roughly enough items)__
