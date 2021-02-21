@@ -30,3 +30,7 @@ You may want to grab yourself diamond tool with efficiency on it as the time req
 
 #### 🧨 Explosions
 You can try blowing up a chest. Different locks have different blast resistances though with the netherite lock being entirely blast proof
+
+### Additional stuff
+
+**Streamers** - There is a config option called `show lock name` which if set to `false` will hide the locks name, this may be useful when streaming to make sure no one makes a key with the same name as your lock and griefs/steals your stuff
