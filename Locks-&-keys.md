@@ -18,7 +18,7 @@ A brief overview of each lock and there properties is given below...
 1) Craft a padlock and rename it in an anvil with a unique, memorable name
 2) Shift right click on any block entity** you want to lock, this can be a chest, enchantment table, modded block etc...
 
-![Locking a block](https://media3.giphy.com/media/kQXxVGEZhOZdKCLDtx/giphy.gif)
+[Video Example](https://streamable.com/e/lo3z08)
 
 ## Giving access to other players
 1) Craft a key and rename it in an anvil to the same name as your padlock
