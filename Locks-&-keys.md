@@ -33,6 +33,6 @@ You can try blowing up a chest. Different locks have different blast resistances
 
 ## Config options
 
-**Streamers** - There is a config option called `show lock name` which if set to `false` will hide the locks name, this may be useful when streaming to make sure no one makes a key with the same name as your lock and griefs/steals your stuff
+**Streamers** - There is a config option called `showLockName` which if set to `false` will hide the locks name, this may be useful when streaming to make sure no one makes a key with the same name as your lock and griefs/steals your stuff
 
 **Block break time** - The `breakMultiplier` value within the config can be used to increase or decrease the speed at which the locked entities can be broken
