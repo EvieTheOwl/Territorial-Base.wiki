@@ -1,7 +1,7 @@
 # How locking works
-Locks in territorial are a little unique. As a player you are able to lock literally any block entity**, vanilla or modded. This lock doesn't make the block un-breakable but instead makes it much harder to get into. There are different tiers of locks available from the ordinary padlock crafted using iron to the netherite lock which is pretty tricky to get into.
+Locks in territorial are a little unique. As a player you are able to lock literally any block entity ([What is a block entity?](https://minecraft.gamepedia.com/Block_entity)), vanilla or modded. This lock doesn't make the block un-breakable but instead makes it much harder to get into. There are different tiers of locks available from the ordinary padlock crafted using iron to the netherite lock which is pretty tricky to get into.
 
-** [What is a block entity?](https://minecraft.gamepedia.com/Block_entity)
+
 
 A brief overview of each lock and there properties is given below...
 | Lock name | Blast resistance | Mining speed modifier | Break time | Break time (efficiency 5) |
@@ -18,7 +18,7 @@ A brief overview of each lock and there properties is given below...
 1) Craft a padlock and rename it in an anvil with a unique, memorable name
 2) Shift right click on any block entity** you want to lock, this can be a chest, enchantment table, modded block etc...
 
-![Locking a block](https://streamable.com/lo3z08)
+![Locking a block](https://media3.giphy.com/media/kQXxVGEZhOZdKCLDtx/giphy.gif)
 
 ## Giving access to other players
 1) Craft a key and rename it in an anvil to the same name as your padlock
