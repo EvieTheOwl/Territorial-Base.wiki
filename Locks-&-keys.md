@@ -26,7 +26,7 @@ Locks in territorial are a little unique. As a player you are able to lock liter
 Your best bet for getting into a locked block is by using a lockpick. These are easy to craft and are enchantable, be warned however they tend to break easily.
   
 ### ⛏️ By brute force
-You may want to grab yourself diamond tool with efficiency on it as the time required to break locked blocks is significantly increased. It is still possible however.
+It will take a lot longer to break the lock but you can try breaking it. Note that not for blocks with an inventory not all the items will be retrieved once the lock is broken and the longer it takes to break the less likely you are to get anything out
 
 ### 🧨 Explosions
 You can try blowing up a chest. Different locks have different blast resistances though with the netherite lock being entirely blast proof
