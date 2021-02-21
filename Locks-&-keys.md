@@ -19,7 +19,7 @@ Locks in territorial are a little unique. As a player you are able to lock liter
 ## Giving access to other players
 1) Craft a key and rename it in an anvil to the same name as your padlock
 2) Give it to another player
-3) That player can now access the chest whenever the key is in there hand, inventory or key ring / wallet
+3) That player can now access the locked block entity whenever the key is in there hand, inventory or key ring / wallet
 
 ## Breaking a lock
 ### 🔓 Lockpick Method
