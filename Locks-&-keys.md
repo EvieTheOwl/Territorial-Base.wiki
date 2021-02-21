@@ -3,6 +3,7 @@ Locks in territorial are a little unique. As a player you are able to lock liter
 
 A brief overview of each lock and there properties is given below...
 
+** [What is a block entity?](https://minecraft.gamepedia.com/Block_entity)
 
 ## Locking a block
 1) Craft a padlock and rename it in an anvil with a unique, memorable name
@@ -18,5 +19,3 @@ A brief overview of each lock and there properties is given below...
 **By brute force** - You may want to grab yourself diamond tool with efficiency on it as the time required to break locked blocks is significantly increased. It is still possible however.
 
 **Explosions** - You can try blowing up a chest. Different locks have different blast resistances though with the netherite lock being entirely blast proof
-
-** [What is a block entity?](https://minecraft.gamepedia.com/Block_entity)
