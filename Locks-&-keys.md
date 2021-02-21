@@ -14,8 +14,11 @@ A brief overview of each lock and there properties is given below...
 2) Give it to another player
 
 ## Breaking a lock
-**Lockpick Method** - Your best bet for getting into a locked block is by using a `lockpick`. These are easy to craft and are enchantable, be warned however they tend to break easily.
+### 🔓 Lockpick Method
+Your best bet for getting into a locked block is by using a `lockpick`. These are easy to craft and are enchantable, be warned however they tend to break easily.
   
-**By brute force** - You may want to grab yourself diamond tool with efficiency on it as the time required to break locked blocks is significantly increased. It is still possible however.
+### ⛏️ By brute force
+You may want to grab yourself diamond tool with efficiency on it as the time required to break locked blocks is significantly increased. It is still possible however.
 
-**Explosions** - You can try blowing up a chest. Different locks have different blast resistances though with the netherite lock being entirely blast proof
+### 🧨 Explosions
+You can try blowing up a chest. Different locks have different blast resistances though with the netherite lock being entirely blast proof
