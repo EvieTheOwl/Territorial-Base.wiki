@@ -12,7 +12,7 @@ You can try blowing it up. Different locks have different blast resistances thou
 If you don't own a lock it's name gets obfuscated using squiggly magic text. If for example however you kill a player and they drop a key you can use this key and check if it fits any containers nearby. It is also possible to shift click and remove the lock entirely if you feeling extra mean 🤩
 
 ## Special keys (PLANNED FEATURE, NOT YET IMPLEMENTED)
-None of these keys are craftable and are instead found in chests spread throughout the world. None of the keys are free of consequences I just wont be stating them so you can discover the pain for yourselves. Please also don't share with others, it ruins the fun.
+None of these keys are craftable and are instead found in chests spread throughout the world. None of the keys are free of consequences.
 
 ### Ender Key
 Found exclusively in end cities. Allows you to access other players ender chests 😨. Simply rename a key to the name of the player you want to target, make sure there online and right click. You now have a brief window to stash and grab
