@@ -22,6 +22,6 @@ For only the greediest of players. Found in dungeon chests throughout the world.
 
 ### Recovering from the Key of Carnis spell
 There are only 3 ways to escape the keys spell
-- **Be forgiven by the person you stole from** - Rename a `Scroll of forgiveness` to the name of your target player and present a peace offering to the player. Right click the scroll and it will get sent even if the player is offline at the time
+- **Be forgiven by the person you stole from** - If you managed to keep the key after it was used you can present a peace offering by again right clicking the key and presenting your offering to the player in question. They don't have to be online for you to do this.
 - **Obtain the essence of life and store it in a heart locket** - Murder passive (friendly) mobs whilst you have a heart locket in your inventory. This will slowly refill the locket until at some point it can be consumed to remove the effect. Killing villagers gives you extra points
 - **Kill a player in hardcore mode** - Restores 4 hearts
