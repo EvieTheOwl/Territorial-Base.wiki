@@ -18,7 +18,7 @@ None of these keys are craftable and are instead found in chests spread througho
 Found exclusively in end cities. Allows you to access other players ender chests 😨. Simply rename a key to the name of the player you want to target, make sure there online and right click. You now have a brief window to stash and grab
 
 ### Key of Carnis
-The key of greed found in dungeon chests throughout the world. Will allow you to steal anything from any locked chest but potentially you could loose some health in the process, permanently. If your greed overcomes you you end up paying the price there are 2 ways to overcome the effect...
+For the greediest players out there, found in dungeon chests throughout the world. Will allow you to steal anything from any locked chest but potentially you could loose some health in the process, permanently. If your greed overcomes you you end up paying the price there are 2 ways to overcome the effect...
 
 ### Recovering from the Key of Carnis spell
 There are only 3 ways to escape the keys spell
