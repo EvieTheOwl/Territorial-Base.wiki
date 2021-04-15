@@ -12,16 +12,23 @@ Locks in territorial are a little unique. As a player you are able to lock liter
 * `Un-enchanted break time` - Based upon how long it takes to break a chest with a diamond axe
 * `Enchanted break time` - The same but with an efficiency 5 axe
 
-## Locking a block ([Video Example](https://streamable.com/e/lo3z08))
+## Locking a block
 1) Craft a padlock and rename it in an anvil with a unique, memorable name
-2) Shift right click on any block entity you want to lock, this can be a chest, enchantment table, modded block etc...
+2) Craft a key and place in the crafting grid alongside the padlock
+2) Shift right click on any block you want to lock with the padlock
+
+`Note: The 2nd step can be skipped by disabling in the config`
+
+## Accessing a locked block
+Simply make sure you have a matching key in your inventory or in your hand. You can also store keys on keyrings
 
 ## Giving access to other players
-1) Craft a key and rename it in an anvil to the same name as your padlock
-2) Give it to another player
-3) That player can now access the locked block entity whenever the key is in there hand, inventory or key ring / wallet
+Give another player a key which matches your locks id. To change the name of a key simply place in a crafting grid alongside a padlock or rename it in an anvil
 
-## Breaking a lock
+## Removing a lock
+Shift right click a locked block with the correct key in hand
+
+## Breaking into locked blocks
 ### 🔓 Lockpick Method
 Your best bet for getting into a locked block is by using a lockpick. These are easy to craft and are enchantable, be warned however they tend to break easily.
   
@@ -31,7 +38,12 @@ It will take a lot longer to break the lock but you can try anyway. Note that fo
 ### 🧨 Explosions
 You can try blowing it up. Different locks have different blast resistances though with the netherite lock being entirely blast proof
 
+### 🔑 Using a key
+If you don't own a lock it's name gets obfuscated using squiggly magic text. If for example however you kill a player and they drop a key you can use this key and check if it fits any containers nearby. It is also possible to shift click and remove the lock entirely if you feeling extra mean 🤩
+
 ## Config options
+
+**Simple Locking** - By default the 2nd step where a key is required by a player to unlock a block is enabled. This can however be disabled to make locking a block a bit easier by setting `requiresKey` to `false`
 
 **Streamers** - There is a config option called `showLockName` which if set to `false` will hide the locks name, this may be useful when streaming to make sure no one makes a key with the same name as your lock and griefs/steals your stuff
 
