@@ -1,4 +1,4 @@
-# Welcome to the Territorial mods wiki
+# Welcome to the Territorial mod wiki
 
 ## Tooltips
 The majority of the info you need is available within tooltips attached to items or blocks within the game. To view info on how to use an item simply hold **_SHIFT_** whilst hovering over the item. To view stats and additional properties do the same but hold **_CTRL_** instead
