@@ -1,0 +1,32 @@
+- Lenses are crafted in a similar way to Firework Stars
+- Crafted from up to 3 Amethysts with each additional Amethyst increasing the laser beams strength
+- Lenses can be dyed any colour and additional effects can be applied using different ingredients
+
+## Effects
+
+<img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/2/25/Glowstone_Dust_JE2_BE2.png/revision/latest?cb=20190430044519" width=30/> **Glowstone Dust -** Highlights any Mobs/Players that walk through the laser
+
+<img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/a/ab/Diamond_JE3_BE3.png/revision/latest?cb=20200325185152" width=30/> **Diamond -** Produces a rainbow effect
+
+<img src="https://static.wikia.nocookie.net/minecraft/images/b/b3/GlowBerriesItem.png/revision/latest/scale-to-width-down/160?cb=20210203185212" width=30/> **Glow Berries -** Let there be light!
+
+<img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/2/26/Emerald_JE3_BE3.png/revision/latest?cb=20191229174220" width=30/> **Emerald -** Sparkle sparkle
+
+<img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/b/b3/Nether_Star.gif/revision/latest?cb=20200428015751" width=30/> **Nether Star -** Insta death 
+
+## Example
+
+TODO - Include example here
+
+## Redstone
+
+### Transmitter & receiver
+There are 2 components for each laser. The transmitter, which sends the laser and the receiver which can detect the laser and any interruption in it's path, e.g. a player or mob walking in-front of it or a piston moving a block in-front
+
+### Beam strength
+The strength of the beam is dependent on the strength of the redstone signal input as well as the strength of the lens
+
+
+
+
+
