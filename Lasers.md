@@ -4,7 +4,7 @@
 
 ## Effects
 
-<img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/2/25/Glowstone_Dust_JE2_BE2.png/revision/latest?cb=20190430044519" width=30/> **Glowstone Dust -** Highlights any Mobs/Players that walk through the laser
+<img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/7/75/Glow_Ink_Sac_JE1_BE1.png/revision/latest/scale-to-width-down/160?cb=20210120202031" width=30/> **Glow Ink Sac -** Highlights any Mobs/Players that walk through the laser
 
 <img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/a/ab/Diamond_JE3_BE3.png/revision/latest?cb=20200325185152" width=30/> **Diamond -** Produces a rainbow effect
 
