@@ -1,4 +1,4 @@
-Lasers in territorial are versatile and have a range of different uses which vary from decorative to very destructive. Laser transmitters are crafted using a lens which determines the properties of the laser. These lenses can be swapped out later
+Lasers in territorial are versatile and have a range of different uses which vary from decorative to destructive. Laser transmitters are crafted using a lens which determines the properties of the laser. These lenses can be swapped out later
 
 ## Lenses
 
