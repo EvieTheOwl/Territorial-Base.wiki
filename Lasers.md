@@ -1,5 +1,5 @@
 - Lenses are crafted in a similar way to Firework Stars
-- Crafted from up to 3 Amethysts with each additional Amethyst increasing the laser beams strength
+- Crafted from up to 3 Amethysts with each additional Amethyst increasing the laser beams strength which ranges from no effect, to blinding a mob/player and setting them on fire.
 - Lenses can be dyed any colour and additional effects can be applied using different ingredients
 
 ## Effects
@@ -20,12 +20,11 @@ TODO - Include example here
 
 ## Redstone
 
+### Beam width
+The strength of the redstone signal input corresponds directly to the width of the laser beam
+
 ### Transmitter & receiver
 There are 2 components for each laser. The transmitter, which sends the laser and the receiver which can detect the laser and any interruption in it's path, e.g. a player or mob walking in-front of it or a piston moving a block in-front
-
-### Beam strength
-The strength of the beam is dependent on the strength of the redstone signal input as well as the strength of the lens
-
 
 
 
