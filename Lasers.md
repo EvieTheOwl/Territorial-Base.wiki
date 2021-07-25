@@ -14,9 +14,15 @@
 
 <img src="https://static.wikia.nocookie.net/minecraft_gamepedia/images/b/b3/Nether_Star.gif/revision/latest?cb=20200428015751" width=30/> **Nether Star -** Insta death 
 
-## Example
+## Crafting Lenses
 
-TODO - Include example here
+**Basic Lens (no effects)**
+  
+<img src="https://i.imgur.com/c2mJQdW.png" width=500/>
+
+**Deadly lens (rainbow, highlight & sparkle effects)**
+  
+<img src="https://i.imgur.com/2olnb6c.png" width=500/>
 
 ## Redstone
 
