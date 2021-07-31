@@ -37,6 +37,7 @@ The strength of the redstone signal input corresponds directly to the width of t
 ### Transmitter & receiver
 There are 2 components for each laser. The transmitter, which sends the laser and the receiver which can detect the laser and any interruption in it's path, e.g. a player or mob walking in-front of it or a piston moving a block in-front
 
+## Protection
+<img src="https://i.imgur.com/HEPTf53.png" width=150/>
 
-
-
+Wearing a full suit of gold armour protects against any negative effects both on the upper and lower body. Wearing just the helmet protects against blindness
