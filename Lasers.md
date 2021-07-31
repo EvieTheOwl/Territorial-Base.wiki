@@ -38,9 +38,9 @@ The strength of the redstone signal input corresponds directly to the width of t
 There are 2 components for each laser. The transmitter, which sends the laser and the receiver which can detect the laser and any interruption in it's path, e.g. a player or mob walking in-front of it or a piston moving a block in-front
 
 ## Protection
-<img src="https://i.imgur.com/HEPTf53.png" width=150/>
+<img src="https://i.imgur.com/HEPTf53.png" height=220/> <img src="https://i.imgur.com/EWLWhrX.png" height=220/>
 
-**Gold Helmet - ** Protects against blindness  
+**Gold Helmet -** Protects against blindness  
 **Gold Boots & Leggings -** Protects the lower body from all negative effects  
 **Gold Chestplate & Helmet -** Protects the upper body from all negative effects  
 **Gold Horse Armour -** Protects your horse 🐎  
