@@ -11,7 +11,7 @@ You can try blowing it up. Different locks have different blast resistances thou
 ### 🔑 Using a key
 If you don't own a lock it's name gets obfuscated using squiggly magic text. If for example however you kill a player and they drop a key you can use this key and check if it fits any containers nearby. It is also possible to shift click with a key in hand and remove the lock entirely if you feeling extra mean 🤩
 
-## Special keys (PLANNED FEATURE, NOT YET IMPLEMENTED)
+## Special keys
 None of these keys are craftable and are instead found in chests spread throughout the world. Some of the keys come with consequences
 
 ### Ender Key
