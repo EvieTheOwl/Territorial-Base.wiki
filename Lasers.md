@@ -5,7 +5,7 @@ Lasers in territorial are versatile and have a range of different uses which var
 - Lenses are crafted in a similar way to Firework Stars
 - Crafted from up to 3 Amethysts with each additional Amethyst increasing the laser beams strength which ranges from no effect, to blinding a mob/player and setting them on fire
 - Lenses can be dyed any colour and additional effects can be applied using different ingredients
-- You can quickly swap out lenses without re-crafting the entire laser transmitter, simply right click a Laser Transmitter with the lens in hand
+- You can quickly swap out lenses without re-crafting the entire laser transmitter, simply right click with the lens in hand
 
 ## Effects
 
